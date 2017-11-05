@@ -1,4 +1,3 @@
-## 01) Requirements Specification
 Requirements specification is the elicitation, evaluation and analysis of the system’s objectives, functionalities and constraints to be achieved by a software system. They are important to create a clear understanding of the system and help us build the system as the stakeholder’s request. More information about the requirements of the system can be accessed from the related GitHub repository. 
 The requirements of the project are grouped as functional requirements and non-functional requirements. A score of 10 to 50 are given to requirements depending on their importance to the system (50 is highest, 10 is lowest).
 1)	**User Roles**
