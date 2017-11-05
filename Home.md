@@ -1,1 +1,2 @@
-Welcome to the Twitter-Hoax-Finder wiki!
+Welcome! This repository is created for the course "SWE599 - Project". The purpose of this project is to design a web site that allows its users to be able to search tweets by text or image and detect if the tweet is real or a hoax.<br/>
+For more information about the requirements please visit the <a href="https://github.com/okanmenevseoglu/Twitter-Hoax-Finder/wiki/01)-Requirements-Specification">Requirements Specification</a> page.
