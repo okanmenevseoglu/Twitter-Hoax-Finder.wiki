@@ -1,0 +1,4 @@
+A project plan, according to the Project Management Body of Knowledge (PMBOK), is: "...a formal, approved document used to guide both project execution and project control. The primary uses of the project plan are to document planning assumptions and decisions, facilitate communication among project stakeholders, and document approved scope, cost, and schedule baselines. A project plan may be summarized or detailed." (For more information, visit: [Project plan](https://en.wikipedia.org/wiki/Project_plan))
+<br><h2><b>Planned Duration: 05 Oct 2017 - 18 Dec 2017</b></h2>
+To view the image in full screen, please visit [this](https://raw.githubusercontent.com/okanmenevseoglu/Twitter-Hoax-Finder/master/DesignFiles/swe599%20-%20project%20plan.jpg) link.
+![Twitter Hoax Finder Project Plan](https://github.com/okanmenevseoglu/Twitter-Hoax-Finder/blob/master/DesignFiles/swe599%20-%20project%20plan.jpg)
